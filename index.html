@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brainrot Catalog</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Browse Available Brainrots</h1>
+    <input type="text" id="searchBar" placeholder="Search brainrots..." />
+  </header>
+
+  <main>
+    <section id="steps">
+      <h2>3 Steps</h2>
+      <ol>
+        <li>Pick your brainrots</li>
+        <li>Go to checkout</li>
+        <li>Confirm order</li>
+      </ol>
+    </section>
+
+    <section id="catalog"></section>
+
+    <section id="checkout">
+      <h2>Checkout</h2>
+      <form id="orderForm">
+        <label>Roblox Username (not display name):</label>
+        <input type="text" id="username" required />
+        <button type="submit">Confirm Order</button>
+      </form>
+      <div id="orderMessage"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
